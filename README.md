@@ -6,20 +6,24 @@ Currently focused on developing skills in **Python, data analysis, and visualiza
 
 ---
 
-## Skills
-Python • Pandas • SQL • Data Analysis • Linux • Proxmox • Docker • Networking
+## Areas of Interest
+- Data Analysis & Visualization
+- Python for Data Processing
+- Exploratory Data Analysis
+- Infrastructure & System Monitoring
+- Technical Problem Solving
 
 ---
 
 ## Technologies
 
-**Data & Analytics**
+**Data & Analytics:**
 Python • Pandas • Data Cleaning • Data Visualization
 
-**Infrastructure**
+**Infrastructure:**
 Proxmox VE • Linux • Docker • TrueNAS
 
-**Development**
+**Development:**
 Python • JavaScript • Node.js • HTML / CSS
 
 <!--
