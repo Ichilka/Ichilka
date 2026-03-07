@@ -6,34 +6,21 @@ Currently focused on developing skills in **Python, data analysis, and visualiza
 
 ---
 
-## Areas of Interest
-- Data Analysis & Visualization
-- Python for Data Processing
-- Exploratory Data Analysis
-- Infrastructure & System Monitoring
-- Technical Problem Solving
+## Skills
+Python • Pandas • SQL • Data Analysis • Linux • Proxmox • Docker • Networking
 
 ---
 
 ## Technologies
 
 **Data & Analytics**
-- Python
-- Pandas
-- Data Cleaning
-- Data Visualization
+Python • Pandas • Data Cleaning • Data Visualization
 
 **Infrastructure**
-- Proxmox VE
-- Linux
-- Docker
-- TrueNAS
+Proxmox VE • Linux • Docker • TrueNAS
 
 **Development**
-- Python
-- JavaScript
-- Node.js
-- HTML / CSS
+Python • JavaScript • Node.js • HTML / CSS
 
 <!--
 **Ichilka/Ichilka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
