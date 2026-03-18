@@ -1,9 +1,6 @@
 ## Hi there 👋
 
-I'm an aspiring **Data Analyst** with a technical background in infrastructure, networking, and system troubleshooting. I enjoy using data to identify patterns, solve problems, and build practical insights.
-
-Currently focused on developing skills in **Python, data analysis, and visualization** while continuing to build technical projects.
-
+[Portfolio](https://portfolio.ichikaonline.com)
 ---
 
 ## Areas of Interest
