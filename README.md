@@ -1,39 +1,38 @@
-## Hi there 👋
+## Danny Luong-Chau
 
-[Portfolio](https://portfolio.ichikaonline.com)
+**IT Director** · Printing & Publishing
+
+Technology leader running infrastructure, security, and IT operations for a
+multi-facility manufacturing environment. 8 years in IT — 5 hands-on, 3
+leading teams. I still build, because better decisions come from understanding
+the work.
+
+🔗 **[Portfolio → portfolio.ichikaonline.com](https://portfolio.ichikaonline.com)**
+
 ---
 
-## Areas of Interest
-- Data Analysis & Visualization
-- Python for Data Processing
-- Exploratory Data Analysis
-- Infrastructure & System Monitoring
-- Technical Problem Solving
+### What I Do
+
+- **Leadership & Strategy** — IT planning, budgeting, vendor management, project delivery
+- **Networking** — LAN/WAN, routing & switching, firewalls, VPNs
+- **Cybersecurity** — security infrastructure, endpoint protection, awareness training, incident response
+- **Infrastructure & Cloud** — virtualization, servers, backups, Azure, AWS, Microsoft 365
+- **Automation** — PowerShell, scripting, deployment tooling
 
 ---
 
-## Technologies
+### Certifications
 
-**Data & Analytics:**
-Python • Pandas • Data Cleaning • Data Visualization
+`Cisco CCNA` · `AWS Cloud Practitioner` · `CompTIA Security+` · `Network+` · `A+`
 
-**Infrastructure:**
-Proxmox VE • Linux • Docker • TrueNAS
+---
 
-**Development:**
-Python • JavaScript • Node.js • HTML / CSS
+### Tech I Work With
 
-<!--
-**Ichilka/Ichilka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Infrastructure:** Proxmox VE · Linux · Windows Server · Docker · TrueNAS · Active Directory · Entra ID
+**Cloud:** Azure · AWS · Microsoft 365
+**Automation:** PowerShell · Bash · Python
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Reach me through my [portfolio](https://portfolio.ichikaonline.com) or connect on LinkedIn.
