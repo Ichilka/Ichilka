@@ -1,38 +1,24 @@
-## Danny Luong-Chau
+<!-- ■ cyan ■ magenta ■ yellow ■ key -->
+# Danny Luong-Chau
 
-**IT Director** · Printing & Publishing
+### I run the tech behind the presses, then go home and build more of it.
 
-Technology leader running infrastructure, security, and IT operations for a
-multi-facility manufacturing environment. 8 years in IT — 5 hands-on, 3
-leading teams. I still build, because better decisions come from understanding
-the work.
+IT Director in printing & publishing · Buffalo, NY · **[Portfolio](https://ichilka.github.io)** · **[LinkedIn](https://www.linkedin.com/in/danny-luong-chau-332a352a3)**
 
-🔗 **[Portfolio → portfolio.ichikaonline.com](https://portfolio.ichikaonline.com)**
+## Building
 
----
+| Project | What it is |
+| --- | --- |
+| **[ZER0](https://github.com/Ichilka/ZER0)** | Self-hosted AI dashboard with a memory you own: chat, voice and agents over plain Markdown notes |
+| **[Ichilka Vault](https://github.com/Ichilka/ichilka-vault)** | Blank Obsidian vault that Claude sets up and looks after, with hard rules enforced in code |
+| **Home apps** *(private)* | A finance dashboard for two, a movie night app and a Deadlock counter-item picker |
 
-### What I Do
+## Home lab
 
-- **Leadership & Strategy** — IT planning, budgeting, vendor management, project delivery
-- **Networking** — LAN/WAN, routing & switching, firewalls, VPNs
-- **Cybersecurity** — security infrastructure, endpoint protection, awareness training, incident response
-- **Infrastructure & Cloud** — virtualization, servers, backups, Azure, AWS, Microsoft 365
-- **Automation** — PowerShell, scripting, deployment tooling
+Proxmox · LXC · Docker · UniFi with segmented VLANs · Tailscale · Nginx Proxy Manager · Home Assistant
 
----
+## Day job
 
-### Certifications
+Infrastructure, networking, security and Microsoft 365 for a manufacturing operation. If it happens twice, it gets a written procedure or a script.
 
-`Cisco CCNA` · `AWS Cloud Practitioner` · `CompTIA Security+` · `Network+` · `A+`
-
----
-
-### Tech I Work With
-
-**Infrastructure:** Proxmox VE · Linux · Windows Server · Docker · TrueNAS · Active Directory · Entra ID
-**Cloud:** Azure · AWS · Microsoft 365
-**Automation:** PowerShell · Bash · Python
-
----
-
-📫 Reach me through my [portfolio](https://portfolio.ichikaonline.com) or connect on LinkedIn.
+`Python` `PowerShell` `Bash` `JavaScript` · `CCNA` `Security+` `Network+` `A+` `AWS Cloud Practitioner`
