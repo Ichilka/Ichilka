@@ -1,24 +1,11 @@
-<!-- ■ cyan ■ magenta ■ yellow ■ key -->
-# Danny Luong-Chau
+<a href="https://ichilka.github.io"><img src="banner.svg" width="100%" alt="Danny Luong-Chau. IT Director in Buffalo, NY. I keep a printing company running by day and build my own tools at night."></a>
 
-### I run the tech behind the presses, then go home and build more of it.
+I run networks, servers and security for a commercial printer, where an outage can stop a press. At home I build self-hosted AI tools and break things in my lab first.
 
-IT Director in printing & publishing · Buffalo, NY · **[Portfolio](https://ichilka.github.io)** · **[LinkedIn](https://www.linkedin.com/in/danny-luong-chau-332a352a3)**
+**[Portfolio](https://ichilka.github.io)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/danny-luong-chau-332a352a3)**
 
-## Building
+<a href="https://github.com/Ichilka/ZER0"><img src="zer0.png" width="100%" alt="ZER0: a self-hosted AI dashboard. Chat or talk to it, and what it learns is saved as plain notes you own."></a>
 
-| Project | What it is |
-| --- | --- |
-| **[ZER0](https://github.com/Ichilka/ZER0)** | Self-hosted AI dashboard with a memory you own: chat, voice and agents over plain Markdown notes |
-| **[Ichilka Vault](https://github.com/Ichilka/ichilka-vault)** | Blank Obsidian vault that Claude sets up and looks after, with hard rules enforced in code |
-| **Home apps** *(private)* | A finance dashboard for two, a movie night app and a Deadlock counter-item picker |
+<a href="https://github.com/Ichilka/ichilka-vault"><img src="vault.png" width="100%" alt="Ichilka Vault: empty Obsidian notes that Claude sets up around you. Hard rules are code, so it can't skip them."></a>
 
-## Home lab
-
-Proxmox · LXC · Docker · UniFi with segmented VLANs · Tailscale · Nginx Proxy Manager · Home Assistant
-
-## Day job
-
-Infrastructure, networking, security and Microsoft 365 for a manufacturing operation. If it happens twice, it gets a written procedure or a script.
-
-`Python` `PowerShell` `Bash` `JavaScript` · `CCNA` `Security+` `Network+` `A+` `AWS Cloud Practitioner`
+<img src="tools.svg" width="100%" alt="Tools I use: Proxmox, UniFi, Docker, Tailscale, Home Assistant, Python, PowerShell and Microsoft 365">
