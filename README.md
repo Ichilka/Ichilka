@@ -42,7 +42,7 @@ An Obsidian vault that Claude sets up around you and maintains. It searches befo
 
 ## What I work with
 
-| | |
+| Area | Tools and skills |
 |---|---|
 | **Networks** | Routing and switching, VLANs, firewalls and NAT, VPN, DNS, UniFi |
 | **Systems** | Windows Server, Active Directory, Group Policy, Hyper-V, Proxmox, Linux, Docker |
